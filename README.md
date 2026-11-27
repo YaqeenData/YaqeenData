@@ -12,6 +12,8 @@
 <a href="https://yaqeenalhalal.dev"><img width="100%" src="assets/yaqeen-github-banner.png" alt="Yaqeen Alhalal | Data Engineer" /></a>
 </div>
 
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
 <h3 align="left">👩🏻‍💻 About Me</h3>
 
 ###
@@ -26,6 +28,8 @@ I turn messy, scattered data into pipelines you can trust.
 - 🌍 **Learning:** Italian 🇮🇹, Russian 🇷🇺 and Arabic Sign Language 🤟🏻
 
 ###
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 <h3 align="left">🔥 My Stats</h3>
 
@@ -46,6 +50,8 @@ I turn messy, scattered data into pipelines you can trust.
 </div>
 
 ###
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 <h3 align="left">🛠 Languages & Tools</h3>
 
@@ -86,6 +92,8 @@ I turn messy, scattered data into pipelines you can trust.
 </div>
 
 ###
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 <h3 align="left">🤝 Connect with Me</h3>
 
