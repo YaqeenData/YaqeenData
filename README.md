@@ -1,5 +1,5 @@
 <div align="center">
-  <img height="150" src="https://camo.githubusercontent.com/4f40ae2ce6ed399620464ebdc59b82e8f4182fa50c83dd9e70870ca3f16e1019/68747470733a2f2f6d656469612e74656e6f722e636f6d2f515643314e6d623954775541414141692f636f64696e672e676966" />
+  <img width="420" src="assets/yaqeen-waving.gif" alt="Yaqeen waving at her desk" />
 </div>
 
 ###
@@ -9,7 +9,7 @@
 <h3 align="center">A Data Engineer 👩🏻‍💻</h3>
 <div align="center">
   
-<img height="250" width=800 src="assets/GitHubHeader.png" />
+<a href="https://yaqeenalhalal.dev"><img width="100%" src="assets/yaqeen-github-banner.png" alt="Yaqeen Alhalal | Data Engineer" /></a>
 </div>
 
 <h3 align="left">👩🏻‍💻 About Me</h3>
@@ -34,14 +34,14 @@ I'm Yaqeen Alhalal, a Data Engineer from Saudi Arabia 🇸🇦<br><br>
 
 <div align="center">
   <img
-    src="https://streak-stats.demolab.com?user=YaqeenData&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5"
-    height="150"
+    src="https://streak-stats.demolab.com?user=YaqeenData&locale=en&mode=daily&hide_border=false&border_radius=8&background=070D22&border=2E3A78&stroke=2E3A78&ring=FF7FAE&fire=FF8A2B&currStreakNum=F3F5FF&sideNums=F3F5FF&currStreakLabel=FF7FAE&sideLabels=8FAEFF&dates=8C9AC8"
+    height="165"
     alt="GitHub Streak"
   />
   <img width="10" />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YaqeenData&layout=compact&theme=dracula&hide_border=false"
-    height="150"
+    src="https://raw.githubusercontent.com/YaqeenData/YaqeenData/languages-output/languages.svg"
+    height="165"
     alt="Most Used Languages"
   />
 </div>
@@ -63,6 +63,10 @@ I'm Yaqeen Alhalal, a Data Engineer from Saudi Arabia 🇸🇦<br><br>
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" height="40" alt="SQLAlchemy" />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" height="40" alt="Apache Airflow" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" height="40" alt="Apache Spark" />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="Kubernetes" />
@@ -78,6 +82,8 @@ I'm Yaqeen Alhalal, a Data Engineer from Saudi Arabia 🇸🇦<br><br>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="FastAPI" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
 </div>
 
 ###
@@ -87,6 +93,9 @@ I'm Yaqeen Alhalal, a Data Engineer from Saudi Arabia 🇸🇦<br><br>
 ###
 
 <div align="left">
+  <a href="https://yaqeenalhalal.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-yaqeenalhalal.dev-FF7FAE?style=flat-square&labelColor=070D22" height="25" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/yaqeen-alhalal-8388541a3/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="37" height="25" alt="LinkedIn" />
   </a>
